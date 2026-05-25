@@ -1,2 +1,2 @@
-# tuepathglobe-site
+# truepathglobe-site
 Consulting website
